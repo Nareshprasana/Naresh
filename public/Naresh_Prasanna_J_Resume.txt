@@ -1,0 +1,46 @@
+Naresh Prasanna J
+Frontend Developer (React.js & Next.js) | AI-Powered Web Builder
+
+Email: nareshprasanna965@gmail.com
+Phone: 9751523487
+Location: Pune
+
+Summary
+Frontend Developer with 1+ year of experience building responsive, high-performance web applications using React.js and Next.js. Focused on UI development, performance optimization, API integration, scalable frontend architecture, and AI-assisted development tools.
+
+Skills
+Frontend: React.js, Next.js, HTML5, CSS3, Tailwind CSS
+Performance: Page Speed Optimization, Efficient Rendering, API Optimization
+Tools: Git, GitHub, Docker
+Development: REST APIs, Component-Based Architecture, Cross-Browser Compatibility
+AI Tools: ChatGPT, GitHub Copilot
+
+Experience
+Backend Developer - Investza
+Apr 2025 - Present, Pune
+- Built APIs and improved performance by 30%
+- Collaborated with frontend teams
+- Automated workflows
+
+Digital Transformation Developer - ELGI Equipment Limited
+Feb 2023 - Sep 2023
+- Built React app with responsive UI
+- Improved engagement by 30%
+- Translated design to code
+
+Projects
+AI-Powered Lead Management Web App
+- Next.js app with dashboards
+- Role-based UI
+- 30% performance improvement
+- Reusable components
+
+Wealth Tracker Web App
+- React + Spring Boot
+- Data visualization dashboards
+- Secure authentication
+- Optimized API performance
+
+Education
+B.E. Electronics and Communication Engineering (2020-2024)
+Jansons Institute of Technology
