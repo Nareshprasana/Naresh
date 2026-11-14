@@ -1,46 +1,63 @@
 Naresh Prasanna J
-Frontend Developer (React.js & Next.js) | AI-Powered Web Builder
+Forward Deployed Engineer | AI Engineer | Python Backend Developer
 
+Salem, Tamil Nadu, India
 Email: nareshprasanna965@gmail.com
 Phone: 9751523487
-Location: Pune
+LinkedIn: https://linkedin.com/in/naresh-prasanna51636a222
+GitHub: https://github.com/Nareshprasana
 
-Summary
-Frontend Developer with 1+ year of experience building responsive, high-performance web applications using React.js and Next.js. Focused on UI development, performance optimization, API integration, scalable frontend architecture, and AI-assisted development tools.
+PROFESSIONAL SUMMARY
+Software developer with 1 year and 9 months of combined experience in Python backend development, REST APIs, AI/LLM integration, and application deployment. Skilled in building backend services, automating workflows, optimizing databases, and troubleshooting applications. Interested in Forward Deployed Engineering, combining AI integration and practical problem-solving.
 
-Skills
-Frontend: React.js, Next.js, HTML5, CSS3, Tailwind CSS
-Performance: Page Speed Optimization, Efficient Rendering, API Optimization
-Tools: Git, GitHub, Docker
-Development: REST APIs, Component-Based Architecture, Cross-Browser Compatibility
-AI Tools: ChatGPT, GitHub Copilot
+PROFESSIONAL EXPERIENCE
 
-Experience
-Backend Developer - Investza
-Apr 2025 - Present, Pune
-- Built APIs and improved performance by 30%
-- Collaborated with frontend teams
-- Automated workflows
+Backend Developer | Investza
+Pune, India | April 2025 – May 2026
+- Developed Python backend services and data-processing workflows, improving processing speed by 30%.
+- Built REST APIs, automation workflows, and Python-based data pipelines.
+- Optimized PostgreSQL queries and indexes, improving database performance by 35%.
+- Deployed applications on AWS EC2 and VPS using Nginx and PM2.
+- Performed API testing, debugging, and production troubleshooting using Postman.
+- Collaborated with cross-functional teams.
 
-Digital Transformation Developer - ELGI Equipment Limited
-Feb 2023 - Sep 2023
-- Built React app with responsive UI
-- Improved engagement by 30%
-- Translated design to code
+Digital Transformation Intern | ELGI Equipment Limited
+Coimbatore, India | February 2023 – September 2023
+- Developed an interactive 3D web application using React, improving user engagement by 30%.
+- Fine-tuned LLaMA-based models, contributing to a 35% improvement in AI response accuracy.
+- Designed and tested prompt-based AI workflows, focusing on response reliability and safety.
+- Conducted AI experiments and evaluations to assess model performance and improve response quality.
+- Worked on combining frontend application development with AI-based capabilities.
 
-Projects
-AI-Powered Lead Management Web App
-- Next.js app with dashboards
-- Role-based UI
-- 30% performance improvement
-- Reusable components
+FEATURED PROJECTS
 
-Wealth Tracker Web App
-- React + Spring Boot
-- Data visualization dashboards
-- Secure authentication
-- Optimized API performance
+VAPT — Vulnerability Assessment and Penetration Testing Platform | In progress
+Technologies: Python, Backend APIs, Database Integration, Security Testing
+- Developing a platform to organize and automate vulnerability assessment workflows.
+- Working on scan orchestration, vulnerability processing, analysis, and security reporting.
+- Exploring asynchronous processing for long-running security scan operations.
+- Focusing on API security, authentication, authorization, input validation, and secure data handling.
+- Designing requirements around tenant isolation, access control, audit logging, and sensitive-data protection.
 
-Education
-B.E. Electronics and Communication Engineering (2020-2024)
-Jansons Institute of Technology
+LangGraph AI Agent Project | Learning and development
+Technologies: Python, LangGraph
+- Exploring agent workflow design and orchestration using LangGraph.
+- Working toward structured AI workflows that connect different processing steps.
+
+TECHNICAL SKILLS
+Programming: Python, JavaScript, SQL
+AI & LLM Engineering: LLM Integration, Prompt Engineering, AI Agents, AI Workflow Automation, LLaMA Fine-tuning and Evaluation
+Agent Development: LangGraph, Graph-based Agent Orchestration, API-based Workflow Integration
+Backend Engineering: FastAPI, Flask, Node.js, Express.js, REST APIs, JWT Authentication, Microservices
+Frontend Engineering: React.js, Next.js
+Databases: PostgreSQL, MySQL, MongoDB, Prisma ORM
+Cloud & Deployment: AWS EC2, VPS Deployment, Docker, Nginx, PM2, Linux
+Engineering Tools: Git, GitHub, Postman, n8n, API Testing, Debugging
+Forward Deployed Engineering: End-to-End Application Development, System Integration, Backend Automation, Application Deployment, Production Troubleshooting, Cross-functional Collaboration
+
+EDUCATION
+Bachelor of Engineering — Electronics and Communication Engineering
+Jansons Institute of Technology, Coimbatore | 2020 – 2024
+
+LANGUAGES
+Tamil, English, Kannada
