@@ -98,3 +98,4 @@ The typography pairs an authoritative geometric grotesque for editorial headline
 - `md`: `768px` (2-column layout begins)
 - `lg`: `1024px` (asymmetric 12-column editorial grid active)
 - `xl`: `1280px` (full architectural width with structural margin guides)
+
